@@ -1,0 +1,5 @@
+{
+  "name": "Moodflix",
+  "description": "A mini streaming companion app to explore movies, create personal moodboards, and get AI-powered movie recommendations.",
+  "requestFramePermissions": []
+}
